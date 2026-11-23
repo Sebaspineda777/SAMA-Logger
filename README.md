@@ -53,4 +53,7 @@ Notas:Apartir de la 3086 se cambio en el payload fecha por timestamp.
 | SA-3089           | Rev 1.2 | v 0.1.3  | Vigia del Fuerte   | 11/11/26    | SOLAR sin Transmisión|
 | SA-3049           | Rev 1.2 | v 0.1.3  | Murindo 1          | 17/11/26    | SOLAR con Pilotos    |
 | SA-3058           | Rev 1.2 | v 0.1.3  | Murindo 2          | 07/11/26    | SOLAR con Pilotos    |
+| SA-3045           | Rev 1.2 | v 0.1.3  | Chigorodo          | 23/11/26    | SOLAR con Pilotos    |
+| SA-3090           | Rev 1.2 | v 0.1.3  | Zaragoza           | 23/11/26    | SOLAR con Pilotos    |
+| SA-3091           | Rev 1.2 | v 0.1.3  | Turbo              | 23/11/26    | SOLAR con Pilotos    |
 
