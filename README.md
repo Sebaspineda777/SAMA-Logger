@@ -57,6 +57,9 @@ Notas:Apartir de la 3086 se cambio en el payload fecha por timestamp.
 | SA-3090           | Rev 1.2 | v 0.1.3  | Zaragoza           | 23/11/26    | SOLAR con Pilotos    |
 | SA-3091           | Rev 1.2 | v 0.1.3  | Turbo              | 23/11/26    | SOLAR con Pilotos    |
 | SA-3031           | Rev 1.2 | v 0.1.3  | Arboletes          | 14/12/26    | SOLAR con Pilotos    |
+| SA-3047           | Rev 1.2 | v 0.1.3  | Dabeiba            | 23/12/26    | SOLAR con Pilotos    |
+| SA-3051           | Rev 1.2 | v 0.1.3  | Caracoli           | 23/12/26    | SOLAR con Pilotos    |
+| SA-3038           | Rev 1.2 | v 0.1.3  | Caceres            | 23/12/26    | SOLAR con Pilotos    |
 |                                                                                                  |
 | SG-001            | Rev 1.0 | v 0.0.1  | Las Changas        | 19/11/26    | Geofono con RUT      |
 | SG-002            | Rev 1.0 | v 0.0.1  | Las Changas        | 19/11/26    | Geofono con RUT      |
